@@ -1,3 +1,4 @@
 Welcome to the Incentivus wiki!
 
-* https://youtu.be/Wthgl-JKFJU
+* [YouTube](https://youtu.be/Wthgl-JKFJU)
+* [Prior work](https://github.com/mtefagh/Incentivus/wiki/Prior-work)
