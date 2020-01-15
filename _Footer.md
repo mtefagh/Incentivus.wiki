@@ -1,0 +1,1 @@
+Copyright © 2019-2020 [fee](https://mtefagh.github.io/Incentivus/)
